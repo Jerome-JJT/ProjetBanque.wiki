@@ -1,0 +1,11 @@
+#Initial 
+
+Planification initiale
+
+![Planification initiale](https://github.com/Jerome-JJT/ProjetBanque/blob/master/Documentation/Planification.png)
+
+# Sprint 1
+
+MCD et MLD
+
+![MCD and MLD](https://github.com/Jerome-JJT/ProjetBanque/blob/master/Base%20de%20donn%C3%A9e%20visuel/MLD%20-%20MCD.png)
