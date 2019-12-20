@@ -14,4 +14,4 @@ Prenez les fichiers et faites un drag and drop dans Heidi SQL par exemple. Sinon
 
 ### [Sprint rétrospective du sprint 1](https://github.com/Jerome-JJT/ProjetBanque/wiki/Sprint-r%C3%A9trospective-du-sprint-1)
 
-### [Sprint rétrospective du sprint 2](https://github.com/Jerome-JJT/ProjetBanque/wiki/Sprint-2-R%C3%A9trospective)
+### [Sprint rétrospective du sprint 2](https://github.com/Jerome-JJT/ProjetBanque/wiki/Sprint-r%C3%A9trospective-du-sprint-2)
