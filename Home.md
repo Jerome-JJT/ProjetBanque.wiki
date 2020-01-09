@@ -2,13 +2,13 @@
 
 Ce projet a pour but de créer une application de banque en C#. Nous pourrons y faire des payements, suivre nos transaction et même a une entreprise de pouvoir verser un salaire en toute facilité avec un système de liste réserver uniquement au entreprise. Ce projet est réalisé par Jérôme Jaquemet et Keanu Trosset au CPNV.
 
-Nous comptons aussi donner au administrateur un accès privilégié pour pouvoir entre autre: 
--Voir tout les utilisateurs de l'application.
--Filtrer les utilisateurs.
--Voir leurs transactions.
--Filtrer les transactions.
--Modifier les mots de passes des utilisateurs.
--Modifier le montant d'argent des utilisateurs.
+Nous comptons aussi donner au administrateur un accès privilégié pour pouvoir entre autre: <br>
+-Voir tout les utilisateurs de l'application.<br>
+-Filtrer les utilisateurs.<br>
+-Voir leurs transactions.<br>
+-Filtrer les transactions.<br>
+-Modifier les mots de passes des utilisateurs.<br>
+-Modifier le montant d'argent des utilisateurs.<br>
 
 Pour les utilisateurs, une page profil sera disponible pour pouvoir modifier son mot de passe ou supprimer son compte.
 
