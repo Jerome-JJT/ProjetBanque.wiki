@@ -1,5 +1,20 @@
 Bienvenue dans le wiki de notre ProjetBanque ! 
 
+Ce projet a pour but de créer une application de banque en C#. Nous pourrons y faire des payements, suivre nos transaction et même a une entreprise de pouvoir verser un salaire en toute facilité avec un système de liste réserver uniquement au entreprise. Ce projet est réalisé par Jérôme Jaquemet et Keanu Trosset au CPNV.
+
+Nous comptons aussi donner au administrateur un accès privilégié pour pouvoir entre autre: 
+-Voir tout les utilisateurs de l'application.
+-Filtrer les utilisateurs.
+-Voir leurs transactions.
+-Filtrer les transactions.
+-Modifier les mots de passes des utilisateurs.
+-Modifier le montant d'argent des utilisateurs.
+
+Pour les utilisateurs, une page profil sera disponible pour pouvoir modifier son mot de passe ou supprimer son compte.
+
+L'historique des transactions contiens l'IBAN du destinataire et du receveur, le montant de payement, la raison par exemple salaire, et la date du payement.
+
+
 Premièrement, il vous faut crée la base de donnée et l'identifiant. Un lien ci dessous vous donne les scripts a insérer dans votre base de donnée local. 
 Prenez les fichiers et faites un drag and drop dans Heidi SQL par exemple. Sinon, Créer une nouvelle requête et copier coller le texte et faite "Exécuter".
 
