@@ -14,9 +14,10 @@ Pour les utilisateurs, une page profil sera disponible pour pouvoir modifier son
 
 L'historique des transactions contiens l'IBAN du destinataire et du receveur, le montant de payement, la raison par exemple salaire, et la date du payement.
 
+Maintenant on va vous expliquer comment mettre en place notre application.
 
 Premièrement, il vous faut crée la base de donnée et l'identifiant. Un lien ci dessous vous donne les scripts a insérer dans votre base de donnée local. 
-Prenez les fichiers et faites un drag and drop dans Heidi SQL par exemple. Sinon, Créer une nouvelle requête et copier coller le texte et faite "Exécuter".
+Ensuite, prenez les fichiers et faites un drag and drop dans Heidi SQL par exemple. Sinon, Créer une nouvelle requête et copier coller le texte et faite "Exécuter".
 
 ### [SQL](https://github.com/Jerome-JJT/ProjetBanque/tree/master/SQL)
 
