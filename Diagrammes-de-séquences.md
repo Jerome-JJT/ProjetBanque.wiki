@@ -2,7 +2,7 @@
 
 ### Register page
 
-![Diagramme register](https://github.com/Jerome-JJT/ProjetBanque/blob/master/Diagramme/Regster.png)
+![Diagramme register](https://github.com/Jerome-JJT/ProjetBanque/blob/master/Diagramme/Register.png)
 
 ### Login page
 
