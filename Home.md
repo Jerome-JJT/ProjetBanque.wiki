@@ -21,7 +21,9 @@ Ensuite, prenez les fichiers et faites un drag and drop dans Heidi SQL par exemp
 
 ### [SQL](https://github.com/Jerome-JJT/ProjetBanque/tree/master/SQL)
 
-### [Documentation technique](https://github.com/Jerome-JJT/ProjetBanque/blob/master/Docs/TechnicalDocumentation.zip)
+### [Documentation technique V1](https://github.com/Jerome-JJT/ProjetBanque/blob/master/Docs/TechnicalDocumentationV1.zip)
+
+### [Documentation technique V3](https://github.com/Jerome-JJT/ProjetBanque/blob/master/Docs/TechnicalDocumentationV3.zip)
 
 ### [Diagrammes de séquences](https://github.com/Jerome-JJT/ProjetBanque/wiki/Diagrammes-de-s%C3%A9quences)
 
