@@ -14,7 +14,7 @@ Des que une personne a coder une fonctionnalité, l'autre essaye de trouver des 
 
 La communication dans l’équipe est adéquate
 
-Quand il y a on problème sur les fonctionnalité nous nous regroupons et parlons 
+Quand il y a un problème sur les fonctionnalités nous nous regroupons et parlons 
 
 Le projet a eu de l'avance sur le planning de base
 
