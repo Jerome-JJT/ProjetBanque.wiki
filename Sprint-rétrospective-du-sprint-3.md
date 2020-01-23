@@ -1,6 +1,6 @@
 # Rétrospective
 
-#Résolution des problèmes de la deuxième rétrospective:
+# Résolution des problèmes de la deuxième rétrospective:
 Les commentaires sont mis maintenant immédiatement et en se référant au ancien commentaires
 
 Nous créons des taches Icesrum régulièrement
@@ -21,7 +21,4 @@ Quand il y a on problème sur les fonctionnalité nous nous regroupons et parlon
 Keanu est trop fort, donc Jérôme se sent inférieur a la divinité suprême qu'est Keanu. Oh Keanu, être a l'origine de tout dans ce monde, pardonne Jérôme de ses péchés.
 
 L’héritage a été implémenté un peu tardivement
-
-
-
 
