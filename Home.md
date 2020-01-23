@@ -25,7 +25,7 @@ Ensuite, prenez les fichiers et faites un drag and drop dans Heidi SQL par exemp
 
 ### [Diagrammes de séquences](https://github.com/Jerome-JJT/ProjetBanque/wiki/Diagrammes-de-s%C3%A9quences)
 
-### [Diagramme de classe](https://github.com/Jerome-JJT/ProjetBanque/wiki/https://github.com/Jerome-JJT/ProjetBanque/wiki/https://github.com/Jerome-JJT/ProjetBanque/wiki/Diagramme-de-classe)
+### [Diagramme de classe](https://github.com/Jerome-JJT/ProjetBanque/wiki/Diagramme-de-classe)
 
 ### [Sprints](https://github.com/Jerome-JJT/ProjetBanque/wiki/Sprints)
 
