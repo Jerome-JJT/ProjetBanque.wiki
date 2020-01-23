@@ -29,7 +29,7 @@ Ensuite, prenez les fichiers et faites un drag and drop dans Heidi SQL par exemp
 
 ### [Diagramme de classe](https://github.com/Jerome-JJT/ProjetBanque/wiki/Diagramme-de-classe)
 
-### [Planification + Sprints MLD MCD](https://github.com/Jerome-JJT/ProjetBanque/wiki/Sprints)
+### [Planification + MCD MLD](https://github.com/Jerome-JJT/ProjetBanque/wiki/Planification + MCD MLD)
 
 ### [Sprint rétrospective du sprint 1](https://github.com/Jerome-JJT/ProjetBanque/wiki/Sprint-r%C3%A9trospective-du-sprint-1)
 
