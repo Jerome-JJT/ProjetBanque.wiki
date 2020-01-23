@@ -16,9 +16,10 @@ La communication dans l’équipe est adéquate
 
 Quand il y a on problème sur les fonctionnalité nous nous regroupons et parlons 
 
-## Négatif
+Le projet a eu de l'avance sur le planning de base
 
-Keanu est trop fort, donc Jérôme se sent inférieur a la divinité suprême qu'est Keanu. Oh Keanu, être a l'origine de tout dans ce monde, pardonne Jérôme de ses péchés.
+## Négatif
 
 L’héritage a été implémenté un peu tardivement
 
+Problèmes de nommage de certains éléments dans les Windows forms
