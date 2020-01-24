@@ -1,6 +1,4 @@
-# Initial 
-
-Planification initiale
+# Planification Initial 
 
 ![Planification initiale](https://github.com/Jerome-JJT/ProjetBanque/blob/master/Documentation/Planification.png)
 
