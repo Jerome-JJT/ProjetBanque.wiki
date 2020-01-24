@@ -12,11 +12,11 @@ Nous comptons aussi donner aux administrateurs un accès privilégié pour pouvo
 -Modifier les mots de passe des utilisateurs.<br>
 -Modifier le montant d'argent des utilisateurs.<br>
 
-Pour les utilisateurs, une page profil sera disponible pour pouvoir modifier son mot de passe ou supprimer son compte.
+Pour les utilisateurs, une page profil sera disponible afin qu'ils puissent modifier leur mots de passe ou supprimer leur compte.
 
-L'historique des transactions contiens l'IBAN du destinataire et du receveur, le montant de payement, la raison, par exemple salaire et la date du payement.
+L'historique des transactions contient l'IBAN du destinataire et du receveur ainsi que leurs adresses emails, le montant du payement, la raison (par exemple salaire) et la date du payement.
 
-Maintenant on va vous expliquer comment mettre en place notre application.
+Mise en place de l'application.
 
 Premièrement, il vous faut crée la base de donnée et l'identifiant. Un lien ci dessous vous donne les scripts à insérer dans votre base de donnée local. 
 Ensuite, prenez les fichiers et faites un drag and drop dans Heidi SQL (exemple). Sinon, Créer une nouvelle requête et copier-coller le texte et faite "Exécuter".
