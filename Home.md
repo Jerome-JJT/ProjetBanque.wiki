@@ -1,9 +1,9 @@
 ## Bienvenue dans le wiki de notre ProjetBanque ! 
 
-Ce projet a pour but de créer une application de banque en C#. Nous pourrons y faire des payements, suivre nos transaction et même a une entreprise de pouvoir verser un salaire en toute facilité avec un système de liste réserver uniquement au entreprise. Ce projet est réalisé par Jérôme Jaquemet et Keanu Trosset au CPNV.
+Ce projet a pour but de créer une application de banque en C#. Nous pourrons y faire des payements, suivre nos transactions et même, pour une entreprise, de pouvoir verser un salaire en toute facilité avec un système de liste réservé uniquement pour eux. Ce projet est réalisé par Jérôme Jaquemet et Keanu Trosset au CPNV.
 
 Nous comptons aussi donner au administrateur un accès privilégié pour pouvoir entre autre: <br>
--Voir tout les utilisateurs de l'application.<br>
+-Voir tous les utilisateurs de l'application.<br>
 -Filtrer les utilisateurs.<br>
 -Voir leurs transactions.<br>
 -Filtrer les transactions.<br>
@@ -12,12 +12,12 @@ Nous comptons aussi donner au administrateur un accès privilégié pour pouvoir
 
 Pour les utilisateurs, une page profil sera disponible pour pouvoir modifier son mot de passe ou supprimer son compte.
 
-L'historique des transactions contiens l'IBAN du destinataire et du receveur, le montant de payement, la raison par exemple salaire, et la date du payement.
+L'historique des transactions contiens l'IBAN du destinataire et du receveur, le montant de payement, la raison, par exemple salaire et la date du payement.
 
 Maintenant on va vous expliquer comment mettre en place notre application.
 
-Premièrement, il vous faut crée la base de donnée et l'identifiant. Un lien ci dessous vous donne les scripts a insérer dans votre base de donnée local. 
-Ensuite, prenez les fichiers et faites un drag and drop dans Heidi SQL par exemple. Sinon, Créer une nouvelle requête et copier coller le texte et faite "Exécuter".
+Premièrement, il vous faut crée la base de donnée et l'identifiant. Un lien ci dessous vous donne les scripts à insérer dans votre base de donnée local. 
+Ensuite, prenez les fichiers et faites un drag and drop dans Heidi SQL (exemple). Sinon, Créer une nouvelle requête et copier-coller le texte et faite "Exécuter".
 
 ### [SQL](https://github.com/Jerome-JJT/ProjetBanque/tree/master/SQL)
 
