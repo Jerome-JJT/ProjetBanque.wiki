@@ -1,6 +1,6 @@
 # Rétrospective
 
-# Résolution des problèmes de la deuxième rétrospective:
+## Résolution des problèmes de la deuxième rétrospective:
 Les commentaires sont mis maintenant immédiatement et en se référant au ancien commentaires
 
 Nous créons des taches Icesrum régulièrement
