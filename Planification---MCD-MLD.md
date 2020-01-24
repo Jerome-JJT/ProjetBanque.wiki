@@ -10,7 +10,7 @@ MCD et MLD (chen):
 
 # Sprint 3
 
-MCD et MLD (Merise):
+MCD et MLD (chen):
 
 ![MCD and MLD](https://github.com/Jerome-JJT/ProjetBanque/blob/master/Base%20de%20donn%C3%A9e%20visuel/MLD%20-%20MCDBW.png)
 
