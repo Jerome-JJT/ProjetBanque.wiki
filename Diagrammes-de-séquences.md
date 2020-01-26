@@ -10,4 +10,4 @@
 
 ## Enterprise payement page:
 
-![Diagramme enterprise](https://github.com/Jerome-JJT/ProjetBanque/blob/master/Diagramme/enterprise.png)
+![Diagramme enterprise](https://github.com/Jerome-JJT/ProjetBanque/blob/master/Diagramme/Enterprise.png)
